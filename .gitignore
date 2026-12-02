@@ -1,0 +1,13 @@
+# Secrets & generated configs (never commit!)
+*.key
+*.pem
+*.png
+.env
+.env.*
+rclone.conf
+wg0.conf
+*-client.conf
+filebrowser.db
+.DS_Store
+__pycache__/
+*.pyc
